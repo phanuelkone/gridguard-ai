@@ -1,4 +1,7 @@
 .vercel
 .tools
+.vercel-cli
 .DS_Store
 Thumbs.db
+
+.vercel
